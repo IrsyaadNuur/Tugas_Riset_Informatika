@@ -1,0 +1,7 @@
+Model,Rata-rata peringkat (1=terbaik)
+Random Forest,2.8
+Gradient Boosting (pengganti XGBoost),1.8
+Decision Tree,3.6
+Naive Bayes,5
+KNN,6
+SVM,1.8

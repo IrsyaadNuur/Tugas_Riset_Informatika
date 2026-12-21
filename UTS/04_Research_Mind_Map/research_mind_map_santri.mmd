@@ -1,0 +1,30 @@
+mindmap
+  root((Sistem Rekomendasi Jurusan Kuliah Santri<br/>Model Hibrida RF-AHP-SAW))
+    1. Fenomena dan Masalah
+      Lulusan pesantren sering bingung memilih jurusan sesuai potensi akademik
+      Pilihan kampus dipengaruhi faktor non-akademik: biaya, beasiswa santri, lingkungan religius
+      Keputusan manual cenderung subjektif
+    2. Research Gap
+      Rekomendasi umumnya memakai satu metode saja
+      AHP-SAW tidak belajar dari data historis
+      Random Forest tidak memuat preferensi kampus
+      Konteks santri masih jarang dikaji
+    3. Data dan Kriteria
+      Nilai akademik: mapel umum, agama, bahasa Arab
+      Data historis alumni-jurusan
+      Kriteria kampus: biaya, akreditasi, lokasi, beasiswa, lingkungan ma'had
+      Praproses dan split terstratifikasi 80:20
+    4. Arsitektur Hibrida
+      Tahap 1 Random Forest: probabilitas kecocokan jurusan
+      Tahap 2 AHP: bobot kriteria, uji CR kurang dari sama dengan 0,1
+      Tahap 3 SAW: normalisasi dan perankingan akhir
+    5. Evaluasi dan Pengujian
+      RF: Accuracy, Precision, Recall, F1, Top-k
+      AHP: Consistency Ratio; SAW: analisis sensitivitas bobot
+      Komparasi: RF saja, AHP-SAW saja, Hibrida
+      Validasi pakar atau guru BK dan SUS
+    6. Luaran dan Kontribusi
+      Proposal atau skripsi sesuai standar kampus
+      Draft publikasi jurnal ilmiah
+      Prototipe sistem rekomendasi berbasis web
+      Pendukung keputusan bagi santri, orang tua, dan guru BK pesantren

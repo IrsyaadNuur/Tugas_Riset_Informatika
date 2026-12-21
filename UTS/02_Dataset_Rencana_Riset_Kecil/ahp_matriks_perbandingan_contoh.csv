@@ -1,0 +1,6 @@
+kriteria,C1_Probabilitas_Kecocokan,C2_Kesesuaian_Kampus_Pilihan,C3_Akreditasi,C4_Keketatan,C5_Biaya
+C1_Probabilitas_Kecocokan,1.0,2.0,3.0,4.0,4.0
+C2_Kesesuaian_Kampus_Pilihan,0.5,1.0,2.0,3.0,3.0
+C3_Akreditasi,0.3333,0.5,1.0,2.0,2.0
+C4_Keketatan,0.25,0.3333,0.5,1.0,1.0
+C5_Biaya,0.25,0.3333,0.5,1.0,1.0

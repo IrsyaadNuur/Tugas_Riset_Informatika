@@ -1,0 +1,13 @@
+Himpunan,Metode,Subgrup,n,HR@5 jurusan-kampus,NDCG@5 jurusan-kampus
+Data uji (n=120),RF saja (tanpa SAW),Pilihan-1 = kampus ditempuh,52,0.1369230769230769,0.08152785948159758
+Data uji (n=120),RF saja (tanpa SAW),Pilihan-2 = kampus ditempuh,18,0.1344444444444444,0.07589585958914184
+Data uji (n=120),RF saja (tanpa SAW),Bukan pilihan 1/2,50,0.1092,0.06377155641886936
+Data uji (n=120),Hibrida RF+SAW (bobot AHP),Pilihan-1 = kampus ditempuh,52,0.6730769230769231,0.403276861177409
+Data uji (n=120),Hibrida RF+SAW (bobot AHP),Pilihan-2 = kampus ditempuh,18,0.2222222222222222,0.1360255066044107
+Data uji (n=120),Hibrida RF+SAW (bobot AHP),Bukan pilihan 1/2,50,0.02,0.007737056144690832
+"Pengembangan, prediksi out-of-fold (n=477)",RF saja (tanpa SAW),Pilihan-1 = kampus ditempuh,203,0.1106403940886699,0.06655698139051916
+"Pengembangan, prediksi out-of-fold (n=477)",RF saja (tanpa SAW),Pilihan-2 = kampus ditempuh,72,0.1269444444444444,0.0733292230142881
+"Pengembangan, prediksi out-of-fold (n=477)",RF saja (tanpa SAW),Bukan pilihan 1/2,202,0.127920792079208,0.07617692759516376
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP),Pilihan-1 = kampus ditempuh,203,0.5369458128078818,0.3602946186211417
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP),Pilihan-2 = kampus ditempuh,72,0.2222222222222222,0.1395226465574478
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP),Bukan pilihan 1/2,202,0.009900990099009901,0.004607309693432639

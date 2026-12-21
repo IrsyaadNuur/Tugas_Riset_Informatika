@@ -1,0 +1,8 @@
+Model,Akurasi uji,Macro-F1 uji,Top-3 uji,Hiperparameter terpilih
+Random Forest,0.4666666666666667,0.3844761476340423,0.8666666666666667,"{'model__n_estimators': 300, 'model__min_samples_leaf': 2, 'model__max_features': 'log2', 'model__max_depth': None, 'model__class_weight': None}"
+Gradient Boosting (pengganti XGBoost),0.425,0.3309787031101186,0.8333333333333334,"{'model__max_iter': 100, 'model__max_features': 0.8, 'model__max_depth': 3, 'model__learning_rate': 0.05}"
+Decision Tree,0.3166666666666667,0.2613337716598586,0.7833333333333333,"{'model__min_samples_leaf': 1, 'model__max_depth': 3, 'model__criterion': 'gini'}"
+Naive Bayes,0.3333333333333333,0.3141226831143648,0.7083333333333334,{'model__var_smoothing': 1e-09}
+KNN,0.3416666666666667,0.3315258291146871,0.6083333333333333,"{'model__n_neighbors': 3, 'model__weights': 'distance'}"
+SVM,0.4666666666666667,0.3682958558277289,0.85,"{'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__C': 1}"
+Baseline kelas mayoritas,0.275,0.06162464985994398,0.6166666666666667,-

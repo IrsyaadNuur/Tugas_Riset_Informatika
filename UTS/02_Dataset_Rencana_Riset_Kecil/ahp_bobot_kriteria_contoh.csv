@@ -1,0 +1,6 @@
+kriteria,jenis,bobot,lambda_max,CI,CR,sumber_data
+C1_Probabilitas_Kecocokan,benefit,0.4147,5.0364,0.0091,0.0081,SINTETIS_CONTOH
+C2_Kesesuaian_Kampus_Pilihan,benefit,0.2573,5.0364,0.0091,0.0081,SINTETIS_CONTOH
+C3_Akreditasi,benefit,0.1529,5.0364,0.0091,0.0081,SINTETIS_CONTOH
+C4_Keketatan,cost,0.0876,5.0364,0.0091,0.0081,SINTETIS_CONTOH
+C5_Biaya,cost,0.0876,5.0364,0.0091,0.0081,SINTETIS_CONTOH

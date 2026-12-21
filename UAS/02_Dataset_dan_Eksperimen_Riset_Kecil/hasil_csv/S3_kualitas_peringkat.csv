@@ -1,0 +1,25 @@
+Himpunan,Metode,Tingkat,Hit Rate@3,Hit Rate@5,NDCG@5
+Data uji (n=120),RF saja (tanpa SAW),Jurusan-kampus,0.07283333333333333,0.125,0.07328459988825911
+Data uji (n=120),RF saja (tanpa SAW),Program studi,0.407,0.5401666666666667,0.3403377783602062
+Data uji (n=120),RF saja (tanpa SAW),Rumpun,0.8666666666666667,0.8666666666666667,0.6950347799404825
+Data uji (n=120),Hibrida RF+SAW (bobot AHP),Jurusan-kampus,0.2,0.3333333333333333,0.1983809058944933
+Data uji (n=120),Hibrida RF+SAW (bobot AHP),Program studi,0.4,0.55,0.351624471787081
+Data uji (n=120),Hibrida RF+SAW (bobot AHP),Rumpun,0.8666666666666667,0.8666666666666667,0.6840211781250086
+Data uji (n=120),Hibrida RF+SAW (bobot seragam),Jurusan-kampus,0.1916666666666667,0.3,0.183451837767201
+Data uji (n=120),Hibrida RF+SAW (bobot seragam),Program studi,0.3416666666666667,0.5,0.3164201908810061
+Data uji (n=120),Hibrida RF+SAW (bobot seragam),Rumpun,0.8666666666666667,0.8666666666666667,0.6706277552976283
+Data uji (n=120),Hibrida RF+SAW (bobot AHP + preferensi santri),Jurusan-kampus,0.2333333333333333,0.325,0.2007456702289213
+Data uji (n=120),Hibrida RF+SAW (bobot AHP + preferensi santri),Program studi,0.4,0.5333333333333333,0.3478873124630861
+Data uji (n=120),Hibrida RF+SAW (bobot AHP + preferensi santri),Rumpun,0.8666666666666667,0.8666666666666667,0.6879901863392933
+"Pengembangan, prediksi out-of-fold (n=477)",RF saja (tanpa SAW),Jurusan-kampus,0.07408805031446541,0.1204192872117401,0.07165306216672372
+"Pengembangan, prediksi out-of-fold (n=477)",RF saja (tanpa SAW),Program studi,0.3859958071278826,0.5134591194968554,0.3273163703475428
+"Pengembangan, prediksi out-of-fold (n=477)",RF saja (tanpa SAW),Rumpun,0.8301886792452831,0.8301886792452831,0.6666368230982392
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP),Jurusan-kampus,0.1991614255765199,0.2662473794549266,0.1763440559545103
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP),Program studi,0.3563941299790356,0.4926624737945492,0.3121679648015116
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP),Rumpun,0.8301886792452831,0.8301886792452831,0.6661873021788027
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot seragam),Jurusan-kampus,0.169811320754717,0.2368972746331237,0.150553554947699
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot seragam),Program studi,0.3375262054507338,0.4926624737945492,0.3005581367669266
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot seragam),Rumpun,0.8301886792452831,0.8301886792452831,0.6541576575396894
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP + preferensi santri),Jurusan-kampus,0.1928721174004193,0.2557651991614256,0.1657030190683089
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP + preferensi santri),Program studi,0.3480083857442348,0.4947589098532495,0.3082556368198743
+"Pengembangan, prediksi out-of-fold (n=477)",Hibrida RF+SAW (bobot AHP + preferensi santri),Rumpun,0.8301886792452831,0.8301886792452831,0.6677844919212407
